@@ -1,6 +1,5 @@
 function CanvasItem({ item, onResizeStart, onMoveStart, onItemSelect }) {
   const handleClick = (e) => {
-    // Only select if not clicking on resize handle
     if (!e.target.classList.contains('resize-handle')) {
       onItemSelect?.(item)
     }
